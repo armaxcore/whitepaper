@@ -1,0 +1,2 @@
+# whitepaper
+Armaxcore full whitepaper
